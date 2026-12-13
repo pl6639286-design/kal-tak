@@ -289,7 +289,7 @@ export default function Home() {
           </div>
           <div>
             <strong>{hi ? "संपर्क" : "Contact"}</strong>
-            <p>Contact: Add your email address</p>
+            <p>Contact: pl6639286@gmail.com \ 6299602298</p>
           </div>
           <div>
             <strong>{hi ? "महत्वपूर्ण लिंक" : "Quick Links"}</strong>
